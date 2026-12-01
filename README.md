@@ -66,9 +66,11 @@ I build AI automation that runs in production: omnichannel lead pipelines, suppo
 
 ## 🛠️ Tech Stack
 
-**Languages:** `Python` `TypeScript`
+**Languages:** `Python` `TypeScript` `SQL` `Bash`
 
 **AI & Agentic Systems:** `AI Agents` `RAG` `MCP` `LangChain` `LangGraph` `LlamaIndex` `Embeddings` `Reranking` `Prompt Engineering`
+
+**Engineering Practices:** `Multi-agent systems` `Tool calling` `Human-in-the-loop` `LLM evaluation` `Guardrails` `Fallbacks` `Webhook security (HMAC)` `Voice AI`
 
 **LLMs & AI APIs:** `Anthropic Claude` `OpenAI` `Gemini` `Groq` `OpenRouter` `Ollama` `ElevenLabs` `Whisper` `Kokoro TTS`
 
@@ -80,7 +82,7 @@ I build AI automation that runs in production: omnichannel lead pipelines, suppo
 
 **Databases & Vector Stores:** `PostgreSQL` `pgvector` `Redis` `Qdrant` `Supabase` `Airtable` `NocoDB`
 
-**Infrastructure & Security:** `Docker` `Docker Compose` `Nginx` `Ubuntu VPS` `Let's Encrypt` `UFW` `fail2ban`
+**Infrastructure & Security:** `Linux` `Docker` `Docker Compose` `Nginx` `Ubuntu VPS` `Let's Encrypt` `UFW` `fail2ban` `Git`
 
 **Testing & Observability:** `pytest` `Postman` `Langfuse` `UptimeRobot`
 
