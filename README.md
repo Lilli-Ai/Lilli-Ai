@@ -56,7 +56,7 @@ I build AI automation that runs in production: omnichannel lead pipelines, suppo
 |---------|-------------|-------|
 | LA Portfolio · [Case study](https://la-portfolio-slides.netlify.app/) | Full-stack portfolio with admin panel, email notifications and analytics | Next.js, Supabase, Resend |
 | AI Resume Analyzer | Resume analysis with Gemini API | Python, FastAPI |
-| [Budget Planner Buddy](https://github.com/Lilli-Ai/Budget-Planner-Buddy) | AI budget planner with Google Maps | TypeScript, React |
+| [Budget Planner Buddy](https://github.com/Lilli-Ai/Budget-Planner-Buddy) | AI trip budget planner: auto allocation by category, per-day costs, charts, AI suggestions, Google Maps link | React, TypeScript, Recharts |
 | YouTube Researcher Agent | Google Sheets agent with RapidAPI | Apps Script, RapidAPI |
 | Lost & Found Hub | Lost items platform with AI chatbot | JavaScript, Botpress |
 
