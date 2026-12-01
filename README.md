@@ -68,7 +68,7 @@ I build AI automation that runs in production: omnichannel lead pipelines, suppo
 
 **Languages:** `Python` `TypeScript` `SQL` `Bash`
 
-**AI & Agentic Systems:** `AI Agents` `RAG` `MCP` `LangChain` `LangGraph` `LlamaIndex` `Embeddings` `Reranking` `Prompt Engineering`
+**AI & Agentic Systems:** `AI Agents` `RAG` `MCP` `LangChain` `LangGraph` `LlamaIndex` `Embeddings` `Reranking`
 
 **Engineering Practices:** `Multi-agent systems` `Tool calling` `Human-in-the-loop` `LLM evaluation` `Guardrails` `Fallbacks` `Webhook security (HMAC)` `Voice AI`
 
