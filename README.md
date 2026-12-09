@@ -1,4 +1,4 @@
-# AI Automation Engineer
+# AI Automation Developer
 ### NeuralNomad | Travel Tech | Yerevan, Armenia
 
 I build AI automation that runs in production: omnichannel lead pipelines, support assistants and multi-agent systems, self-hosted end to end. 10+ years in IT and operations.
